@@ -1,0 +1,31 @@
+programa {
+    funcao inicio() {
+        real nota1, nota2, nota3, nota4, media
+
+        escreva("BEM VINDO, VAMOS CALCULAR A SUA MÉDIA\n")
+        escreva("--------------------------------------\n")
+
+        escreva("Digite a primeira nota: ")
+        leia(nota1)
+
+        escreva("Digite a segunda nota: ")
+        leia(nota2)
+
+        escreva("Digite a terceira nota: ")
+        leia(nota3)
+
+        escreva("Digite a quarta nota: ")
+        leia(nota4)
+
+        media <- (nota1 + nota2 + nota3 + nota4) / 4
+
+        escreva(" sua média final é: ", media, ")
+
+        se (media >= 6.0) {
+            escreva("PARABÉNS! VOCÊ ESTÁ APROVADO.")
+        } senao {
+            escreva("VOCÊ FOI REPROVADO.")
+        }
+    }
+}
+
